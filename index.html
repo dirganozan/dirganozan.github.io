@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OzanCode Studio — Mobile Apps</title>
+    <meta name="description" content="OzanCode Studio — Modern, kullanıcı dostu Android uygulamaları. SpinDeck: Karar Çarkı & Kartlar." />
+    <link rel="icon" type="image/png" href="spindeck/icon.png" />
+    <style>
+        :root {
+            --bg: #FAF8F5;
+            --surface: #FFFFFF;
+            --surface-soft: #F6F2EC;
+            --text: #1F1D2B;
+            --muted: #656275;
+            --border: #E5DED4;
+            --coral: #FF6B6B;
+            --mint: #4ECDC4;
+            --amber: #FFB84D;
+            --shadow: 0 10px 30px rgba(31, 29, 43, 0.06);
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #16161E;
+                --surface: #22222E;
+                --surface-soft: #1C1C26;
+                --text: #F6F4F0;
+                --muted: #A7A4B8;
+                --border: #323244;
+                --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+            }
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 40px 20px 64px;
+        }
+        .hero {
+            text-align: center;
+            padding: 28px 20px 36px;
+        }
+        .studio-badge {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--coral);
+            background: rgba(255, 107, 107, 0.12);
+            padding: 6px 14px;
+            border-radius: 999px;
+            margin-bottom: 14px;
+        }
+        h1 {
+            margin: 0 0 10px;
+            font-size: clamp(28px, 5vw, 40px);
+            letter-spacing: -0.02em;
+        }
+        .subtitle {
+            margin: 0 auto;
+            max-width: 540px;
+            color: var(--muted);
+            font-size: 16px;
+        }
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: var(--shadow);
+            margin-bottom: 22px;
+        }
+        .app-row {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .app-icon {
+            width: 84px;
+            height: 84px;
+            border-radius: 20px;
+            object-fit: cover;
+            border: 1px solid var(--border);
+            flex-shrink: 0;
+        }
+        .app-info {
+            flex: 1;
+            min-width: 220px;
+        }
+        .app-info h2 {
+            margin: 0 0 4px;
+            font-size: 22px;
+        }
+        .app-pkg {
+            font-size: 12px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            color: var(--muted);
+            margin-bottom: 10px;
+        }
+        .app-desc {
+            margin: 0 0 16px;
+            color: var(--muted);
+            font-size: 15px;
+        }
+        .actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 18px;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: transform 0.15s ease, opacity 0.15s ease;
+        }
+        .btn:hover { transform: translateY(-1px); opacity: 0.92; }
+        .btn-primary {
+            background: var(--coral);
+            color: #FFFFFF;
+        }
+        .btn-secondary {
+            background: var(--surface-soft);
+            color: var(--text);
+            border: 1px solid var(--border);
+        }
+        .contact h3 {
+            margin: 0 0 8px;
+            font-size: 18px;
+        }
+        .contact p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 15px;
+        }
+        .contact a {
+            color: var(--coral);
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .contact a:hover { text-decoration: underline; }
+        footer {
+            text-align: center;
+            margin-top: 36px;
+            font-size: 13px;
+            color: var(--muted);
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <header class="hero">
+            <div class="studio-badge">Android App Studio</div>
+            <h1>OzanCode Studio</h1>
+            <p class="subtitle">
+                Günlük kararları keyifli, hızlı ve sade hale getiren modern mobil uygulamalar.<br />
+                Modern, lightweight mobile apps designed for everyday life.
+            </p>
+        </header>
+
+        <section class="card" aria-label="SpinDeck">
+            <div class="app-row">
+                <img class="app-icon" src="spindeck/icon.png" alt="SpinDeck Uygulama İkonu" width="84" height="84" />
+                <div class="app-info">
+                    <h2>SpinDeck — Karar Çarkı &amp; Kartlar</h2>
+                    <div class="app-pkg">com.yazilim.spindeck · Android</div>
+                    <p class="app-desc">
+                        Kararsız kaldığınız anlarda kendi destelerinizi oluşturun, fizik tabanlı karar çarkını çevirin veya 3D kart destesinden çekiliş yapın. Hızlı Evet/Hayır ve Zar araçlarıyla %100 çevrimdışı çalışır.
+                    </p>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="spindeck/privacy-policy.html">Gizlilik Politikası / Privacy Policy</a>
+                        <a class="btn btn-secondary" href="mailto:dirganozan14@gmail.com?subject=SpinDeck%20Destek">Destek / Support</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card contact" aria-label="İletişim">
+            <h3>İletişim / Contact</h3>
+            <p>
+                Uygulamalarımız, öneriler veya gizlilik talepleriniz için bizimle iletişime geçebilirsiniz:<br />
+                E-posta: <a href="mailto:dirganozan14@gmail.com">dirganozan14@gmail.com</a>
+            </p>
+        </section>
+
+        <footer>
+            &copy; 2026 OzanCode Studio. Tüm hakları saklıdır / All rights reserved.
+        </footer>
+    </main>
+</body>
+</html>
